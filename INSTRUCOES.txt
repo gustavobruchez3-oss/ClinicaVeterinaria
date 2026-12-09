@@ -1,0 +1,68 @@
+=====================================================
+ CLINICA VETERINARIA - INSTRUCOES (leia so isto)
+ Trio: Mateus, Emerson e Gustavo
+=====================================================
+
+-----------------------------------------------------
+PARTE 1 - COMO RODAR O PROGRAMA
+-----------------------------------------------------
+1. Instale o Java JDK 17 ou mais novo.
+2. Baixe o arquivo gson-2.10.1.jar neste link e coloque dentro da pasta "lib":
+   https://repo1.maven.org/maven2/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar
+3. Clique 2 vezes em  compilar.bat
+4. Clique 2 vezes em  executar.bat
+5. No menu digite 10 (carrega dados de exemplo) e teste as outras opcoes.
+
+-----------------------------------------------------
+PARTE 2 - QUEM FAZ O QUE (cada um commita a sua parte)
+-----------------------------------------------------
+MATEUS  -> pasta src/model, estes arquivos:
+           Pessoa, Funcionario, Veterinario, Atendente, Tutor, Endereco
+
+EMERSON -> src/model: Animal, Prontuario, Consulta
+           pasta src/interfaces (inteira)
+           pasta src/patterns/strategy (inteira)
+
+GUSTAVO -> src/Main.java
+           pastas src/patterns/singleton, src/service, src/util, src/ui
+           mais: lib, .gitignore, compilar.*, executar.*, INSTRUCOES.txt
+
+-----------------------------------------------------
+PARTE 3 - GIT (repita os passos, cada um no seu computador)
+-----------------------------------------------------
+GUSTAVO, primeiro:
+  1. Crie um repositorio vazio no GitHub e adicione Mateus e Emerson
+     como colaboradores (Settings > Collaborators).
+  2. Abra o terminal dentro da pasta do projeto e rode:
+       git init
+       git config user.name "Gustavo"
+       git config user.email "SEU-EMAIL-DO-GITHUB"
+       git add .
+       git commit -m "projeto inicial"
+       git branch -M main
+       git remote add origin URL-DO-REPOSITORIO
+       git push -u origin main
+
+MATEUS e EMERSON, depois (cada um com o seu nome):
+  1. git clone URL-DO-REPOSITORIO
+  2. cd (entre na pasta clonada)
+  3. git config user.name "Mateus"        (Emerson: "Emerson")
+     git config user.email "SEU-EMAIL-DO-GITHUB"
+  4. Mexa nos SEUS arquivos (ex.: acrescente um comentario, melhore um metodo).
+  5. git add .
+     git commit -m "descreva o que mudou"
+     git pull
+     git push
+
+Para conferir se os 3 nomes aparecem:  git log --format="%an | %s"
+
+DICA: faca varios commits pequenos, nao um so. Antes de cada
+"git push", rode "git pull" para pegar o que os outros enviaram.
+
+-----------------------------------------------------
+PARTE 4 - RELATORIO
+-----------------------------------------------------
+Abra o arquivo RELATORIO_modelo.md. A tabela conceito -> classe -> justificativa
+ja esta pronta. Falta so: escrever a introducao, colar o diagrama
+(cole o conteudo de diagrama.puml em plantuml.com), colocar prints do
+programa rodando e o link do repositorio.

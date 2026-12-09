@@ -1,0 +1,6 @@
+target/
+out/
+*.class
+clinica.json
+.idea/
+*.iml

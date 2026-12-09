@@ -1,0 +1,35 @@
+@startuml
+abstract class Pessoa { -nome; -cpf }
+abstract class Funcionario { -salarioBase; +calcularSalario(); +getCargo() }
+class Veterinario { -crmv }
+class Atendente { -horasExtras }
+class Tutor { -telefone }
+class Endereco
+class Animal { -nome; -especie; -raca; -peso }
+class Prontuario
+class Consulta { -dataHora; -valorBase }
+interface Cobravel { +calcularValor() }
+interface DescontoStrategy { +aplicar(valor) }
+class DescontoNenhum
+class DescontoConvenio
+class DescontoTutorFiel
+class RepositorioClinica <<Singleton>>
+
+Pessoa <|-- Funcionario
+Funcionario <|-- Veterinario
+Funcionario <|-- Atendente
+Pessoa <|-- Tutor
+Pessoa *-- Endereco
+Animal *-- Prontuario
+Tutor o-- Animal
+Consulta --> Animal
+Consulta --> Veterinario
+Consulta ..|> Cobravel
+Consulta --> DescontoStrategy
+DescontoStrategy <|.. DescontoNenhum
+DescontoStrategy <|.. DescontoConvenio
+DescontoStrategy <|.. DescontoTutorFiel
+RepositorioClinica o-- Tutor
+RepositorioClinica o-- Funcionario
+RepositorioClinica o-- Consulta
+@enduml
